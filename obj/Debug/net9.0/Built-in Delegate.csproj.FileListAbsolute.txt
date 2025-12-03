@@ -1,0 +1,14 @@
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /bin/Debug/net9.0/Built-in Delegate
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /bin/Debug/net9.0/Built-in Delegate.deps.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /bin/Debug/net9.0/Built-in Delegate.runtimeconfig.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /bin/Debug/net9.0/Built-in Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /bin/Debug/net9.0/Built-in Delegate.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.AssemblyInfoInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.AssemblyInfo.cs
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.csproj.CoreCompileInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/refint/Built-in Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/Built-in Delegate.genruntimeconfig.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Built-in Delegate /obj/Debug/net9.0/ref/Built-in Delegate.dll
